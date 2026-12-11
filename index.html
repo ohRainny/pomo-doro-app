@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFFCFA">
+  <meta name="description" content="Pomo d'oro, seu companheiro de estudos para concursos públicos.">
+  <title>Pomo d'oro ✳ | Meu espaço de estudos</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#home" data-route="home" aria-label="Pomo d'oro, início">Pomo d'oro <span>✳</span></a>
+      <span class="header-badge">✦ Um drop por vez</span>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- Home dashboard -->
+      <section id="home" class="view active" aria-labelledby="home-title">
+        <div class="intro">
+          <span class="eyebrow">Seu cantinho de estudos ✳</span>
+          <h1 id="home-title">Olá! Vamos aproveitar <em>alguns minutinhos?</em></h1>
+          <p>Seu progresso acontece um pouquinho a cada dia. ♡</p>
+        </div>
+
+        <div class="dashboard-grid">
+          <section class="panel progress-panel" aria-labelledby="progress-title">
+            <div class="panel-heading"><span class="icon">✦</span><h2 id="progress-title">Meu progresso</h2></div>
+            <p class="muted">Uma pequena conquista de cada vez.</p>
+            <div class="progress-details"><strong>3 de 10 drops</strong><span>30% da meta ilustrativa</span></div>
+            <div class="progress-track" role="progressbar" aria-label="Progresso de estudo ilustrativo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30"><div class="progress-fill"></div></div>
+            <p class="fine-print">Dados de exemplo. O acompanhamento real virá depois.</p>
+          </section>
+          <section class="panel exam-panel" aria-labelledby="exam-title">
+            <div class="panel-heading"><span class="icon">▤</span><h2 id="exam-title">Meu edital</h2></div>
+            <span class="eyebrow">Concurso selecionado</span>
+            <p class="exam-name" id="home-exam-name">Concurso: ANPD</p>
+            <p class="muted">LGPD — Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+            <button class="text-link" type="button" data-go="edital">Ver meu edital <span aria-hidden="true">→</span></button>
+          </section>
+        </div>
+
+        <section class="section-block" aria-labelledby="drops-home-title">
+          <div class="section-title"><div><span class="eyebrow">Aprenda em pequenos momentos</span><h2 id="drops-home-title">Knowledge Drops <span class="flower">✳</span></h2></div><button type="button" class="text-link" data-go="drops">Ver todos →</button></div>
+          <div class="drop-grid">
+            <article class="drop-card"><span class="drop-icon">✎</span><h3>Questão de concurso</h3><p>Uma questão por vez, no seu ritmo.</p><button type="button" class="concept-open" data-go="questions">Responder questões →</button></article>
+            <article class="drop-card"><span class="drop-icon lavender">✧</span><h3>Concept Drop</h3><p>Conceitos em doses pequenas e claras.</p><button type="button" class="concept-open" data-go="concept">Abrir Concept Drop →</button></article>
+            <article class="drop-card"><span class="drop-icon lavender">✍</span><h3>Discursiva Express</h3><p>Um convite para praticar sua escrita.</p><button type="button" class="concept-open" data-go="discursiva">Praticar escrita →</button></article>
+            <article class="drop-card"><span class="drop-icon">▧</span><h3>Flashcard Drop</h3><p>Relembre conceitos com cartões.</p><button type="button" class="concept-open" data-go="flashcard">Abrir Flashcard Drop →</button></article>
+          </div>
+        </section>
+
+        <section class="section-block" aria-labelledby="pomodoro-home-title">
+          <div class="section-title"><div><span class="eyebrow">Seu momento de foco</span><h2 id="pomodoro-home-title">Pomodoro <span class="flower">✳</span></h2></div><button type="button" class="text-link" data-go="pomodoro">Ver opções →</button></div>
+          <div class="mode-grid"><div class="mode-card"><span class="mode-number">25</span><div><h3>Foco leve</h3><p>25 minutos de foco + 5 de pausa</p></div></div><div class="mode-card"><span class="mode-number">50</span><div><h3>Foco profundo</h3><p>50 minutos de foco + 5 de pausa</p></div></div></div>
+          <p class="fine-print">Escolha um modo na seção Pomodoro para começar a contagem.</p>
+        </section>
+      </section>
+
+      <!-- Navigation destinations: visual placeholders only -->
+      <section id="drops" class="view" aria-labelledby="drops-title" hidden>
+        <div class="intro"><span class="eyebrow">Um pouco de cada vez</span><h1 id="drops-title">Seus <em>Knowledge Drops.</em></h1><p>Escolha o formato que combina com o seu momento.</p></div>
+        <p id="drops-selection-note" class="selection-note" role="status"></p><div class="drop-grid">
+          <article class="drop-card"><span class="drop-icon">✎</span><h2>Questão de concurso</h2><p>Pratique com uma questão por vez.</p><button type="button" class="concept-open" data-go="questions">Responder questões →</button></article>
+          <article class="drop-card"><span class="drop-icon lavender">✧</span><h2>Concept Drop</h2><p>Revisões rápidas de conceitos.</p><button type="button" class="concept-open" data-go="concept">Abrir Concept Drop →</button></article>
+          <article class="drop-card"><span class="drop-icon lavender">✍</span><h2>Discursiva Express</h2><p>Exercite sua escrita.</p><button type="button" class="concept-open" data-go="discursiva">Praticar escrita →</button></article>
+          <article class="drop-card"><span class="drop-icon">▧</span><h2>Flashcard Drop</h2><p>Teste sua memória com cartões.</p><button type="button" class="concept-open" data-go="flashcard">Abrir Flashcard Drop →</button></article>
+        </div>
+      </section>
+      <!-- Concept Drop: the first interactive study feature -->
+      <section id="concept" class="view" aria-labelledby="concept-page-title" hidden>
+        <div class="concept-top"><button type="button" class="text-link" data-go="drops">← Voltar aos Drops</button></div>
+        <div class="intro concept-intro"><span class="eyebrow">Seu conhecimento, um drop por vez ✳</span><h1 id="concept-page-title">Concept <em>Drop.</em></h1><p>Uma ideia importante para revisar em poucos minutos.</p></div>
+        <article class="concept-detail panel" aria-labelledby="concept-name">
+          <div class="concept-meta"><span id="concept-category" class="concept-category">Administração Geral</span><span id="concept-counter" class="concept-counter">1 de 4</span></div>
+          <span class="concept-symbol" aria-hidden="true">✧</span>
+          <h2 id="concept-name">Taylorismo</h2>
+          <p id="concept-explanation" class="concept-explanation">Modelo de administração científica associado a Frederick Taylor, baseado na análise e padronização das tarefas para aumentar a eficiência do trabalho.</p>
+          <p id="concept-feedback" class="concept-feedback" role="status" aria-live="polite"></p>
+          <div class="concept-actions"><button type="button" id="mark-reviewed" class="concept-button secondary">♡ Marcar como revisado</button><button type="button" id="next-concept" class="concept-button primary">Próximo drop →</button></div>
+        </article>
+        <p class="fine-print concept-footnote">Nesta versão, as revisões ficam apenas na memória enquanto a página estiver aberta.</p>
+      </section>
+      <!-- Flashcard Drop: interactive cards with a reveal animation -->
+      <section id="flashcard" class="view" aria-labelledby="flashcard-title" hidden>
+        <div class="concept-top"><button type="button" class="text-link" data-go="drops">← Voltar aos Drops</button></div>
+        <div class="intro concept-intro"><span class="eyebrow">Um conceito de cada vez ✳</span><h1 id="flashcard-title">Flashcard <em>Drop.</em></h1><p>Toque no cartão para revelar a resposta.</p></div>
+        <div class="flashcard-wrap">
+          <div class="flashcard-meta"><span id="flashcard-category" class="concept-category">Administração Geral</span><span id="flashcard-counter" class="concept-counter">Cartão 1 de 4</span></div>
+          <button id="flashcard-flip" class="flashcard" type="button" aria-label="Revelar resposta do cartão" aria-pressed="false">
+            <span class="flashcard-inner">
+              <span class="flashcard-face flashcard-front"><span class="flashcard-decor" aria-hidden="true">✧</span><strong id="flashcard-name">Taylorismo</strong><span class="flashcard-hint">Toque para revelar a resposta ↻</span></span>
+              <span class="flashcard-face flashcard-back"><span class="flashcard-decor" aria-hidden="true">✳</span><span class="flashcard-back-label">Explicação</span><span id="flashcard-answer" class="flashcard-answer">Teoria da Administração Científica de Frederick Taylor, baseada na racionalização e padronização do trabalho para aumentar a eficiência.</span><span class="flashcard-hint">Toque para ver a frente ↻</span></span>
+            </span>
+          </button>
+          <div id="flashcard-assessment" class="flashcard-assessment" hidden>
+            <p>Você conseguiu lembrar?</p>
+            <div class="concept-actions"><button id="flashcard-not-yet" class="concept-button secondary" type="button">Ainda não consegui lembrar</button><button id="flashcard-got-it" class="concept-button primary" type="button">Consegui!</button></div>
+          </div>
+          <p id="flashcard-feedback" class="concept-feedback" role="status" aria-live="polite"></p>
+          <div class="flashcard-navigation"><button id="flashcard-prev" class="concept-button secondary" type="button">← Cartão anterior</button><button id="flashcard-next" class="concept-button primary" type="button">Próximo cartão →</button></div>
+          <p class="fine-print">As respostas de autoavaliação ficam apenas nesta sessão.</p>
+        </div>
+      </section>
+      <!-- Questão Drop: original educational multiple-choice questions -->
+      <section id="questions" class="view" aria-labelledby="questions-title" hidden>
+        <div class="concept-top"><button type="button" class="text-link" data-go="drops">← Voltar aos Drops</button></div>
+        <div class="intro concept-intro"><span class="eyebrow">Pratique com calma ✳</span><h1 id="questions-title">Questão <em>Drop.</em></h1><p>Questões demonstrativas originais sobre a LGPD, não retiradas de provas oficiais.</p></div>
+        <div class="question-wrap">
+          <div id="question-play" class="panel question-panel">
+            <div class="question-meta"><span id="question-topic" class="concept-category">LGPD · Dado pessoal</span><span id="question-counter" class="concept-counter">Questão 1 de 4</span></div>
+            <div class="question-progress" role="progressbar" aria-label="Progresso das questões" aria-valuemin="0" aria-valuemax="4" aria-valuenow="1"><div id="question-progress-fill"></div></div>
+            <h2 id="question-statement">De acordo com o art. 5º, I, da LGPD, dado pessoal é:</h2>
+            <fieldset id="question-options" class="question-options"><legend class="sr-only">Selecione uma alternativa</legend></fieldset>
+            <p id="question-validation" class="question-validation" role="status" aria-live="polite"></p>
+            <button type="button" id="question-confirm" class="concept-button primary">Confirmar resposta</button>
+            <div id="question-result" class="question-result" hidden>
+              <p id="question-result-heading" class="question-result-heading"></p>
+              <p id="question-correct-answer"></p>
+              <p id="question-explanation"></p>
+              <button type="button" id="question-next" class="concept-button primary">Próxima questão →</button>
+            </div>
+          </div>
+          <div id="question-complete" class="panel question-complete" hidden>
+            <span class="question-complete-icon" aria-hidden="true">✳</span>
+            <h2>Mais um passo na sua jornada!</h2>
+            <p id="question-score" class="question-score" role="status" aria-live="polite"></p>
+            <p class="muted">Cada questão é uma oportunidade de aprender. ♡</p>
+            <button type="button" id="question-retry" class="concept-button primary">Tentar novamente ↻</button>
+            <button type="button" class="text-link" data-go="drops">Voltar aos Drops →</button>
+          </div>
+        </div>
+      </section>
+      <!-- Discursiva Express: writing practice, no automated grading -->
+      <section id="discursiva" class="view" aria-labelledby="discursiva-title" hidden>
+        <div class="concept-top"><button type="button" class="text-link" data-go="drops">← Voltar aos Drops</button></div>
+        <div class="intro concept-intro"><span class="eyebrow">Seu espaço de escrita ✳</span><h1 id="discursiva-title">Discursiva <em>Express.</em></h1><p>Organize suas ideias com calma. Aqui, praticar é o que importa.</p></div>
+        <div class="writing-wrap panel">
+          <div class="writing-meta"><span class="concept-category">ANPD · LGPD</span><span id="writing-counter" class="concept-counter">Desafio 1 de 3</span></div>
+          <p class="writing-origin">Proposta original para prática educacional. Não é questão de prova oficial.</p>
+          <h2 id="writing-topic">Proteção de dados pessoais</h2>
+          <p id="writing-prompt" class="writing-prompt">Explique a diferença entre dado pessoal e dado pessoal sensível, apresentando um exemplo de cada categoria conforme a Lei Geral de Proteção de Dados.</p>
+          <label class="writing-label" for="writing-answer">Sua resposta</label>
+          <textarea id="writing-answer" rows="10" placeholder="Comece a escrever aqui, no seu ritmo..." spellcheck="true"></textarea>
+          <div class="writing-info"><span id="writing-words">0 palavras</span><span id="writing-save-state">Ainda não salvo</span></div>
+          <div class="writing-actions"><button id="writing-clear" class="concept-button secondary" type="button">Limpar resposta</button><button id="writing-copy" class="concept-button secondary" type="button">Copiar resposta</button><button id="writing-save" class="concept-button primary" type="button">Salvar resposta</button></div>
+          <p id="writing-feedback" class="concept-feedback" role="status" aria-live="polite"></p>
+          <div class="writing-navigation"><button id="writing-prev" class="concept-button secondary" type="button">← Desafio anterior</button><button id="writing-next" class="concept-button primary" type="button">Próximo desafio →</button></div>
+          <p class="fine-print">As respostas salvas ficam neste navegador. Não há envio a servidores nem correção automática.</p>
+        </div>
+      </section>
+      <!-- Pomo Timer: focus and break countdown, no external services -->
+      <section id="pomodoro" class="view" aria-labelledby="pomodoro-title" hidden>
+        <div class="concept-top"><button type="button" class="text-link" data-go="home">← Voltar à Home</button></div>
+        <div class="intro concept-intro"><span class="eyebrow">Seu momento de foco ✳</span><h1 id="pomodoro-title">Seu tempo também é <em>precioso.</em></h1><p>Escolha seu ritmo, respire fundo e aproveite esse momento.</p></div>
+        <div class="timer-layout">
+          <div class="timer-modes" role="group" aria-label="Escolha o modo Pomodoro">
+            <button type="button" class="timer-mode selected" data-minutes="25" aria-pressed="true"><strong>25 + 5</strong><span>Foco leve</span></button>
+            <button type="button" class="timer-mode" data-minutes="50" aria-pressed="false"><strong>50 + 5</strong><span>Foco profundo</span></button>
+          </div>
+          <div class="timer-panel panel">
+            <div class="timer-phase" id="timer-phase">✦ FOCO</div>
+            <div class="timer-circle" id="timer-circle" role="progressbar" aria-label="Tempo restante da etapa" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100">
+              <div class="timer-center"><span class="timer-gold" aria-hidden="true">✧</span><time id="timer-display" aria-live="off">25:00</time><span id="timer-subtitle">Um momento só seu ♡</span></div>
+            </div>
+            <p id="timer-message" class="timer-message" role="status" aria-live="polite">Pronta para começar? Um minuto de cada vez.</p>
+            <div class="timer-controls"><button type="button" id="timer-start" class="concept-button primary">Iniciar</button><button type="button" id="timer-pause" class="concept-button secondary" hidden>Pausar</button><button type="button" id="timer-resume" class="concept-button primary" hidden>Retomar</button><button type="button" id="timer-reset" class="concept-button secondary">Reiniciar</button></div>
+          </div>
+          <p class="timer-note">✧ Pequenos momentos também podem valer ouro.</p>
+        </div>
+      </section>
+      <section id="edital" class="view" aria-labelledby="edital-title" hidden>
+        <div class="intro"><span class="eyebrow">Sua preparação, do seu jeito ✳</span><h1 id="edital-title">Meu <em>Edital.</em></h1><p>Escolha as disciplinas e os assuntos que fazem parte da sua preparação.</p></div>
+        <div class="edital-layout">
+          <form id="edital-form" class="panel edital-form">
+            <label class="writing-label" for="edital-concurso">Nome do concurso</label>
+            <input id="edital-concurso" type="text" value="ANPD" maxlength="120" required autocomplete="off" placeholder="Ex.: ANPD">
+            <p class="fine-print">Exemplos demonstrativos. Esta lista não representa um edital oficial completo.</p>
+            <div class="edital-toolbar"><h2>Disciplinas e assuntos</h2><span class="muted">Marque o que deseja estudar</span></div>
+            <div id="edital-subjects" class="edital-subjects"></div>
+            <div class="edital-actions"><button type="submit" class="concept-button primary">Salvar meu edital</button><button id="edital-reset" type="button" class="concept-button secondary">Restaurar exemplo</button></div>
+            <p id="edital-feedback" class="concept-feedback" role="status" aria-live="polite"></p>
+          </form>
+          <aside class="panel edital-summary" aria-labelledby="edital-summary-title">
+            <span class="eyebrow">Resumo da preparação</span><h2 id="edital-summary-title">Meu caminho ✳</h2>
+            <p id="edital-summary-concurso"></p><p id="edital-summary-count"></p>
+            <ul id="edital-summary-list"></ul>
+            <p class="fine-print">Os Drops usam sua seleção para priorizar exemplos disponíveis. Nenhum conteúdo é gerado automaticamente.</p>
+            <button type="button" class="text-link" data-go="drops">Explorar meus Drops →</button>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navegação do aplicativo">
+      <button type="button" class="nav-item active" data-go="home" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span><span>Home</span></button>
+      <button type="button" class="nav-item" data-go="drops"><span class="nav-icon" aria-hidden="true">✧</span><span>Drops</span></button>
+      <button type="button" class="nav-item" data-go="pomodoro"><span class="nav-icon" aria-hidden="true">◷</span><span>Pomodoro</span></button>
+      <button type="button" class="nav-item" data-go="edital"><span class="nav-icon" aria-hidden="true">▤</span><span>Meu Edital</span></button>
+    </nav>
+  </div>
+</body>
+</html>
